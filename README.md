@@ -53,9 +53,9 @@ docker build -t railway-xray-template .
 docker run -e UUID=<your-uuid> -e WS_PATH=/a1b2c3d4e5f6 -e PORT=8080 -p 8080:8080 railway-xray-template
 ```
 
-## Cost notes (Railway, checked October 2026)
+## Cost notes (Railway, checked December 2026)
 
-- Trial: one-time $5 credit. Free plan afterwards: $1/month included usage.
+- Trial: one-time $5 credit. Free plan afterwards: $5/month included usage.
 - This service idles at roughly $0.3–0.6/month of memory cost.
 - **Egress is the trap: $0.05/GB.** Treat this as an emergency / light-use
   backup, not a streaming node — heavy video traffic will exhaust the free
